@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frío - Tibio - Caliente</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+
+  <div class="w-full max-w-2xl flex flex-col items-center gap-6">
+
+    
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-center">
+      🔥 Frío / Tibio / Caliente
+    </h1>
+
+    
+    <div class="w-full bg-white border-2 border-black rounded-2xl shadow-lg p-6 sm:p-8">
+
+      
+      <form 
+        onsubmit="adivina(event)"
+        class="flex flex-col items-center gap-6">
+
+        
+        <div class="w-full">
+
+          <label class="block text-center text-base sm:text-lg font-medium mb-3">
+            Escribe un número del 1 al 500
+          </label>
+
+          <input
+            id="num-input"
+            class="w-full border-2 border-black rounded-lg p-3 text-center text-lg outline-none focus:ring-2 focus:ring-black"
+            type="number"
+            min="1"
+            max="500"
+            placeholder="Ejemplo: 250"
+          />
+
+        </div>
+
+       
+        <button
+          id="btn"
+          class="w-full sm:w-auto border-2 border-black rounded-lg px-6 py-3 hover:bg-black hover:text-white transition"
+          type="submit">
+
+          Adivinar
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <script src="./js/app.js"></script>
+
+</body>
+</html>
